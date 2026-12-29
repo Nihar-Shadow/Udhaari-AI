@@ -1,4 +1,4 @@
-# 🚀 Nurothon AI - Intelligent SMB Automation Platform
+# 🚀 Udhaari-AI - Intelligent SMB Automation Platform
 
 > **Transforming Small Business Operations with Conversational AI**
 
