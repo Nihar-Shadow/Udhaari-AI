@@ -36,12 +36,6 @@ Small and Medium Businesses (SMBs) in India face critical operational challenges
 4. **Time Wastage** - 3-4 hours daily spent on manual data entry, inventory checks, and invoice generation
 5. **Error-Prone Operations** - Manual processes lead to 15-20% error rates in order fulfillment
 
-### **The Impact**
-
-- **₹50,000+ monthly losses** due to inventory mismanagement
-- **30% customer dissatisfaction** from delayed order processing
-- **Limited scalability** - businesses can't grow beyond manual capacity
-
 ---
 
 ## 💡 Solution Overview
