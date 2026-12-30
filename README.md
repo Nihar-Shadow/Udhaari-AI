@@ -40,7 +40,7 @@ Small and Medium Businesses (SMBs) in India face critical operational challenges
 
 ## 💡 Solution Overview
 
-**Nurothon AI** is an intelligent, conversational business automation platform that enables SMB owners to manage their entire business through natural language - in **English, Hindi, or Hinglish**.
+**Udhaari-AI** is an intelligent, conversational business automation platform that enables SMB owners to manage their entire business through natural language - in **English, Hindi, or Hinglish**.
 
 ### **Core Innovation**
 
